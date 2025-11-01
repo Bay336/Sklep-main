@@ -1,0 +1,36 @@
+
+.d-block {
+  max-width: 50%;
+  height: 300px;
+  margin: 20px auto;
+  border-radius: 10px;
+  border: 2px solid #2c2c2b;
+
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 60% !important;
+  
+}
+
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+    display: inline-block;
+    width: 20rem;
+    height: 3rem;
+    background-repeat: no-repeat;
+    background-position: 50%;
+    background-size: 138% 100%;
+
+}
+.visually-hidden {
+ 
+span {
+color: black;
+}
+}
+.h3-sl {
+  color: black;
+}
+

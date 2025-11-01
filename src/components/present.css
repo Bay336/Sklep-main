@@ -1,0 +1,6 @@
+.present {
+  height: 100vh;
+  background-image: url('../../public/img/scal-3.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}

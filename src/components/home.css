@@ -1,0 +1,23 @@
+.wrapper {
+ /* background: url('../../public/image/scale.png') no-repeat;
+  background-size: cover;
+  */
+
+  height: 650px;
+
+  text-align: center;
+}
+.home-img {
+margin-top: 40px;
+max-width: 100%;
+background-size: cover;
+}
+
+.home-title {
+  position: absolute;
+  max-width: 380px;
+  height: 100px;
+  top: 100px;
+  left: 165px;
+  
+}
